@@ -1,0 +1,1833 @@
+<!doctype html>
+<html lang="fr" dir="ltr" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>OMS CARS — Location de voitures à Marrakech &amp; Aéroport Ménara</title>
+  <meta name="description" content="Location de voitures à Marrakech et Aéroport Marrakech-Ménara avec OMS CARS RENTAL. Large choix de véhicules récents, service 24/7 et réservation directe sur WhatsApp." />
+  <meta property="og:title" content="OMS CARS — Location de voitures à Marrakech" />
+  <meta property="og:description" content="Roulez avec style et confort à Marrakech. Réservez votre véhicule directement via WhatsApp avec OMS CARS RENTAL." />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=DM+Sans:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            obsidian: '#0B0B0D',
+            charcoal: '#16161A',
+            gold: {
+              50: '#FDF8EC',
+              100: '#F8EAC4',
+              400: '#D4AF37',
+              500: '#C89B3C',
+              600: '#9E7621',
+              700: '#7D5C16'
+            }
+          },
+          fontFamily: {
+            display: ['"Plus Jakarta Sans"', '"Cairo"', 'sans-serif'],
+            sans: ['"DM Sans"', '"Cairo"', 'sans-serif']
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    :root {
+      color-scheme: light;
+      --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    body {
+      font-family: 'DM Sans', 'Cairo', system-ui, -apple-system, sans-serif;
+      background-color: #FAFAFA;
+      color: #141416;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+
+    [dir="rtl"] body {
+      font-family: 'Cairo', 'DM Sans', system-ui, sans-serif;
+    }
+
+    h1, h2, h3, .font-display {
+      font-family: 'Plus Jakarta Sans', 'Cairo', system-ui, sans-serif;
+      text-wrap: balance;
+    }
+
+    [dir="rtl"] h1, [dir="rtl"] h2, [dir="rtl"] h3, [dir="rtl"] .font-display {
+      font-family: 'Cairo', 'Plus Jakarta Sans', sans-serif;
+    }
+
+    .tabular-nums {
+      font-variant-numeric: tabular-nums;
+    }
+
+    :focus-visible {
+      outline: 2px solid #C89B3C;
+      outline-offset: 2px;
+    }
+
+    /* Scroll progress bar */
+    #scroll-progress {
+      transform: scaleX(0);
+      transform-origin: left center;
+      will-change: transform;
+    }
+    [dir="rtl"] #scroll-progress {
+      transform-origin: right center;
+    }
+
+    /* Ambient floating gold glow in hero */
+    @keyframes auraFloat {
+      0%, 100% {
+        transform: translate3d(0, 0, 0) scale(1);
+        opacity: 0.7;
+      }
+      50% {
+        transform: translate3d(-24px, 18px, 0) scale(1.1);
+        opacity: 1;
+      }
+    }
+    .aura-float {
+      animation: auraFloat 9s ease-in-out infinite;
+    }
+
+    /* Hero entrance choreography */
+    @keyframes heroFadeUp {
+      from {
+        opacity: 0;
+        transform: translate3d(0, 22px, 0);
+      }
+      to {
+        opacity: 1;
+        transform: translate3d(0, 0, 0);
+      }
+    }
+
+    .hero-anim {
+      opacity: 0;
+      animation: heroFadeUp 0.75s var(--ease-out-expo) forwards;
+    }
+    .hero-delay-1 { animation-delay: 0.05s; }
+    .hero-delay-2 { animation-delay: 0.14s; }
+    .hero-delay-3 { animation-delay: 0.23s; }
+    .hero-delay-4 { animation-delay: 0.32s; }
+
+    /* Hero car swap transition */
+    @keyframes carSwapIn {
+      from {
+        opacity: 0;
+        transform: translate3d(28px, 0, 0) scale(0.95);
+      }
+      to {
+        opacity: 1;
+        transform: translate3d(0, 0, 0) scale(1);
+      }
+    }
+    .car-swap-anim {
+      animation: carSwapIn 0.55s var(--ease-out-expo);
+    }
+
+    /* Subtle showroom float on hero car */
+    @keyframes carIdleFloat {
+      0%, 100% {
+        transform: translate3d(0, 0, 0);
+      }
+      50% {
+        transform: translate3d(0, -5px, 0);
+      }
+    }
+    .car-idle-float {
+      animation: carIdleFloat 4.8s ease-in-out infinite;
+    }
+
+    /* CTA Shimmer sweep */
+    .btn-shimmer {
+      position: relative;
+      overflow: hidden;
+    }
+    .btn-shimmer::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      transform: translateX(-120%);
+      background: linear-gradient(105deg, transparent 30%, rgba(255, 255, 255, 0.35) 50%, transparent 70%);
+      transition: transform 0.65s var(--ease-out-expo);
+    }
+    .btn-shimmer:hover::after {
+      transform: translateX(120%);
+    }
+
+    /* Infinite fleet marquee */
+    @keyframes marqueeScroll {
+      from {
+        transform: translate3d(0, 0, 0);
+      }
+      to {
+        transform: translate3d(-50%, 0, 0);
+      }
+    }
+    .marquee-track {
+      display: flex;
+      width: max-content;
+      animation: marqueeScroll 34s linear infinite;
+    }
+    [dir="rtl"] .marquee-track {
+      animation-direction: reverse;
+    }
+    .marquee-wrap:hover .marquee-track {
+      animation-play-state: paused;
+    }
+
+    /* Scroll reveal animations */
+    .reveal {
+      opacity: 0;
+      transform: translate3d(0, 26px, 0);
+      transition: opacity 0.7s var(--ease-out-expo), transform 0.7s var(--ease-out-expo);
+      will-change: opacity, transform;
+    }
+    .reveal.is-visible {
+      opacity: 1;
+      transform: translate3d(0, 0, 0);
+    }
+
+    /* Fleet card staggered entrance + 3D tilt support */
+    @keyframes cardEnter {
+      from {
+        opacity: 0;
+        transform: translate3d(0, 22px, 0) scale(0.97);
+      }
+      to {
+        opacity: 1;
+        transform: translate3d(0, 0, 0) scale(1);
+      }
+    }
+    .card-enter {
+      opacity: 0;
+      animation: cardEnter 0.6s var(--ease-out-expo) forwards;
+    }
+    .tilt-card {
+      transform-style: preserve-3d;
+      transition: transform 0.25s var(--ease-out-expo), box-shadow 0.3s var(--ease-out-expo), border-color 0.3s ease;
+      will-change: transform;
+    }
+
+    /* Summary update pop */
+    @keyframes summaryPop {
+      0% { transform: scale(1); }
+      45% { transform: scale(1.06); }
+      100% { transform: scale(1); }
+    }
+    .summary-pop {
+      animation: summaryPop 0.38s var(--ease-out-expo);
+    }
+
+    /* Booking form highlight pulse */
+    @keyframes bookingHighlight {
+      0% {
+        box-shadow: 0 0 0 0 rgba(200, 155, 60, 0.65);
+        border-color: #C89B3C;
+        transform: scale(1);
+      }
+      40% {
+        box-shadow: 0 0 0 14px rgba(200, 155, 60, 0.18);
+        border-color: #C89B3C;
+        transform: scale(1.012);
+      }
+      100% {
+        box-shadow: 0 0 0 0 rgba(200, 155, 60, 0);
+        transform: scale(1);
+      }
+    }
+    .booking-highlight {
+      animation: bookingHighlight 1.35s var(--ease-out-expo);
+    }
+
+    /* Floating WhatsApp subtle pulse ring */
+    @keyframes waPulse {
+      0% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.48); }
+      70% { box-shadow: 0 0 0 14px rgba(37, 211, 102, 0); }
+      100% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0); }
+    }
+    .wa-pulse {
+      animation: waPulse 2.6s ease-out infinite;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto !important;
+      }
+      .hero-anim,
+      .card-enter,
+      .car-swap-anim,
+      .car-idle-float,
+      .aura-float,
+      .marquee-track,
+      .summary-pop,
+      .wa-pulse {
+        animation: none !important;
+        opacity: 1 !important;
+        transform: none !important;
+      }
+      .reveal {
+        opacity: 1 !important;
+        transform: none !important;
+        transition: none !important;
+      }
+      .booking-highlight {
+        animation: none !important;
+        border-color: #C89B3C;
+      }
+      * {
+        transition-duration: 0.01ms !important;
+      }
+    }
+  </style>
+</head>
+<body class="bg-[#FAFAFA] text-[#141416] selection:bg-gold-500/20 selection:text-obsidian">
+
+  <!-- =========================================================
+       TOP BAR (3-Zone Contract: Brand · Nav Links · Primary CTA)
+       ========================================================= -->
+  <header id="site-header" class="sticky top-0 z-40 bg-obsidian/95 backdrop-blur border-b border-white/10 text-white transition-shadow duration-300">
+    <div id="scroll-progress" class="h-[2px] w-full bg-gradient-to-r from-gold-500 via-gold-400 to-gold-500"></div>
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4 lg:gap-8">
+      <!-- Zone 1: Brand -->
+      <a href="#top" class="flex items-center gap-3 whitespace-nowrap shrink-0 group">
+        <img
+          id="brand-logo"
+          src=""
+          alt="OMS CARS"
+          referrerpolicy="no-referrer"
+          class="w-9 h-9 rounded-full object-cover border border-gold-500/40 bg-black shrink-0 transition-transform duration-300 group-hover:scale-105 group-hover:rotate-3"
+        />
+        <span class="font-display font-bold text-lg tracking-tight text-white">OMS CARS</span>
+      </a>
+
+      <!-- Zone 2: Navigation Links -->
+      <nav aria-label="Navigation principale" class="hidden lg:flex items-center gap-7 text-sm font-medium text-neutral-300">
+        <a href="#flotte" data-i18n="navFleet" class="hover:text-gold-400 transition-colors whitespace-nowrap shrink-0">Flotte</a>
+        <a href="#avantages" data-i18n="navBenefits" class="hover:text-gold-400 transition-colors whitespace-nowrap shrink-0">Services</a>
+        <a href="#reserver" data-i18n="navBook" class="hover:text-gold-400 transition-colors whitespace-nowrap shrink-0">Réserver</a>
+        <a href="#contact" data-i18n="navContact" class="hover:text-gold-400 transition-colors whitespace-nowrap shrink-0">Localisation</a>
+      </nav>
+
+      <!-- Zone 3: Language Switch + Direct WhatsApp + Book Action -->
+      <div class="flex items-center gap-2 sm:gap-3 shrink-0">
+        <div class="flex items-center bg-white/10 rounded-lg p-0.5 text-xs font-semibold" role="group" aria-label="Language">
+          <button type="button" data-lang="fr" class="lang-btn px-2 py-1 rounded-md transition-colors whitespace-nowrap">FR</button>
+          <button type="button" data-lang="en" class="lang-btn px-2 py-1 rounded-md transition-colors whitespace-nowrap">EN</button>
+          <button type="button" data-lang="ar" class="lang-btn px-2 py-1 rounded-md transition-colors whitespace-nowrap">AR</button>
+        </div>
+
+        <a
+          id="header-wa-btn"
+          href="#"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="WhatsApp"
+          class="hidden sm:inline-flex items-center gap-1.5 px-3 py-2 rounded-lg text-xs font-semibold text-neutral-200 border border-white/15 hover:border-gold-500/60 hover:text-gold-400 transition-all duration-200 whitespace-nowrap shrink-0"
+        >
+          <svg class="w-4 h-4 text-[#25D366] shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38c1.45.79 3.08 1.21 4.79 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.8 14.02c-.24.68-1.41 1.3-1.95 1.38-.5.08-1.13.11-1.83-.11-.42-.14-.97-.32-1.66-.62-2.92-1.26-4.82-4.2-4.97-4.4-.15-.2-1.19-1.58-1.19-3.02 0-1.44.75-2.15 1.02-2.44.27-.29.59-.37.79-.37.2 0 .4 0 .57.01.18.01.43-.07.67.51.24.59.84 2.04.91 2.19.07.15.12.33.02.53-.1.2-.15.33-.29.5-.15.17-.31.38-.44.51-.15.15-.3.31-.13.61.17.3.76 1.25 1.63 2.02 1.12 1 2.07 1.31 2.37 1.46.3.15.47.12.64-.08.18-.2.75-.87.95-1.17.2-.3.4-.25.67-.15.27.1 1.73.82 2.03.97.3.15.5.22.57.35.07.13.07.75-.17 1.43z"/>
+          </svg>
+          <span data-i18n="headerWa">WhatsApp</span>
+        </a>
+
+        <button
+          type="button"
+          data-scroll-booking
+          class="btn-shimmer px-3.5 py-2 rounded-lg text-xs font-bold bg-gold-500 text-obsidian hover:bg-gold-400 active:scale-95 transition-all duration-200 whitespace-nowrap shrink-0"
+          data-i18n="navCta"
+        >
+          Réserver
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- =========================================================
+         HERO SECTION
+         ========================================================= -->
+    <section class="bg-obsidian text-white relative overflow-hidden border-b border-white/10">
+      <div class="aura-float pointer-events-none absolute -top-24 end-0 w-[520px] h-[520px] rounded-full bg-gold-500/12 blur-3xl"></div>
+      <div class="pointer-events-none absolute -bottom-32 -start-20 w-[400px] h-[400px] rounded-full bg-gold-500/5 blur-3xl"></div>
+
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16 lg:py-20 relative">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-stretch">
+          <!-- Left Column: Proposition -->
+          <div class="lg:col-span-6 flex flex-col justify-center">
+            <p class="hero-anim hero-delay-1 text-sm font-medium text-gold-400 mb-4 flex items-center gap-2">
+              <span data-i18n="heroLocation">Marrakech · Aéroport Marrakech-Ménara</span>
+            </p>
+
+            <h1
+              class="hero-anim hero-delay-2 font-display font-extrabold text-[clamp(2.15rem,4vw,3.4rem)] leading-[1.1] tracking-tight text-white mb-5 max-w-xl"
+              data-i18n="heroTitle"
+            >
+              Roulez avec style et confort à Marrakech.
+            </h1>
+
+            <p class="hero-anim hero-delay-3 text-base sm:text-lg text-neutral-300 leading-relaxed max-w-xl mb-8" data-i18n="heroSubtitle">
+              Large choix de véhicules récents, remise rapide à l'aéroport Marrakech-Ménara ou en ville, et confirmation directe sur WhatsApp.
+            </p>
+
+            <div class="hero-anim hero-delay-4 flex flex-wrap items-center gap-4">
+              <button
+                type="button"
+                data-scroll-booking
+                class="btn-shimmer px-6 py-3.5 rounded-xl bg-gold-500 text-obsidian font-bold text-sm sm:text-base hover:bg-gold-400 hover:-translate-y-0.5 active:translate-y-0 transition-all duration-200 whitespace-nowrap shadow-lg shadow-gold-500/15"
+                data-i18n="heroCta"
+              >
+                Réserver un véhicule
+              </button>
+              <a
+                href="#flotte"
+                class="px-5 py-3.5 rounded-xl border border-white/20 text-white font-semibold text-sm sm:text-base hover:border-gold-500/70 hover:text-gold-400 transition-all duration-200 whitespace-nowrap"
+                data-i18n="heroSecondaryCta"
+              >
+                Découvrir la flotte
+              </a>
+            </div>
+          </div>
+
+          <!-- Right Column: Auto-cycling Featured Vehicle White Studio Frame -->
+          <div class="lg:col-span-6 flex hero-anim hero-delay-2">
+            <div id="hero-showcase" class="w-full rounded-2xl bg-white text-obsidian p-6 sm:p-8 flex flex-col justify-between border border-white/15 shadow-2xl">
+              <div class="flex items-center justify-between gap-4 mb-3">
+                <div>
+                  <p id="hero-car-cat" class="text-xs font-semibold text-gold-700">SUV Prestige</p>
+                  <h2 id="hero-car-name" class="font-display font-bold text-xl sm:text-2xl text-obsidian">Volkswagen Touareg</h2>
+                </div>
+                <div class="flex items-center gap-2 shrink-0">
+                  <button
+                    type="button"
+                    id="hero-prev"
+                    aria-label="Modèle précédent"
+                    class="w-8 h-8 rounded-lg border border-neutral-200 bg-white text-obsidian flex items-center justify-center hover:border-obsidian hover:bg-neutral-50 transition-colors"
+                  >
+                    <svg class="w-4 h-4 rtl:rotate-180" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+                      <path fill-rule="evenodd" d="M12.707 5.293a1 1 0 010 1.414L9.414 10l3.293 3.293a1 1 0 01-1.414 1.414l-4-4a1 1 0 010-1.414l4-4a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                    </svg>
+                  </button>
+                  <button
+                    type="button"
+                    id="hero-next"
+                    aria-label="Modèle suivant"
+                    class="w-8 h-8 rounded-lg border border-neutral-200 bg-white text-obsidian flex items-center justify-center hover:border-obsidian hover:bg-neutral-50 transition-colors"
+                  >
+                    <svg class="w-4 h-4 rtl:rotate-180" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+                      <path fill-rule="evenodd" d="M7.293 14.707a1 1 0 010-1.414L10.586 10 7.293 6.707a1 1 0 011.414-1.414l4 4a1 1 0 010 1.414l-4 4a1 1 0 01-1.414 0z" clip-rule="evenodd"/>
+                    </svg>
+                  </button>
+                </div>
+              </div>
+
+              <div class="aspect-[16/10] w-full flex items-center justify-center my-2 overflow-hidden bg-white p-2 group">
+                <img
+                  id="hero-car-img"
+                  src=""
+                  alt="Volkswagen Touareg OMS CARS"
+                  referrerpolicy="no-referrer"
+                  class="car-idle-float w-full h-full object-contain transition-transform duration-500 ease-out group-hover:scale-[1.04]"
+                />
+              </div>
+
+              <!-- Slide progress dots -->
+              <div id="hero-dots" class="flex items-center justify-center gap-1.5 my-2"></div>
+
+              <div class="mt-3 pt-4 border-t border-neutral-200 flex items-center justify-between gap-4">
+                <div>
+                  <span id="hero-car-meta" class="block text-xs text-neutral-500 tabular-nums">5 places · Automatique</span>
+                  <span id="hero-car-price" class="font-display font-bold text-lg text-obsidian tabular-nums">1 300 MAD / jour</span>
+                </div>
+                <button
+                  type="button"
+                  id="hero-car-book"
+                  class="px-4 py-2.5 rounded-lg bg-obsidian text-white text-xs sm:text-sm font-semibold hover:bg-gold-500 hover:text-obsidian active:scale-95 transition-all duration-200 whitespace-nowrap"
+                  data-i18n="bookThisModel"
+                >
+                  Réserver ce modèle
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 4-Column Service Strip below Hero Split -->
+        <div id="avantages" class="mt-12 pt-10 border-t border-white/10 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-8">
+          <div class="reveal" style="transition-delay: 0ms;">
+            <p class="text-xs font-bold text-gold-400 tabular-nums mb-1.5">01</p>
+            <h3 class="font-display font-semibold text-base text-white mb-1" data-i18n="feat1Title">Aéroport Ménara &amp; Ville</h3>
+            <p class="text-sm text-neutral-400 leading-relaxed" data-i18n="feat1Desc">Prise en charge à l'aéroport Marrakech-Ménara, en agence ou livraison à votre adresse.</p>
+          </div>
+          <div class="reveal" style="transition-delay: 80ms;">
+            <p class="text-xs font-bold text-gold-400 tabular-nums mb-1.5">02</p>
+            <h3 class="font-display font-semibold text-base text-white mb-1" data-i18n="feat2Title">Service 24/7</h3>
+            <p class="text-sm text-neutral-400 leading-relaxed" data-i18n="feat2Desc">Équipe disponible 7j/7 pour vos arrivées de vol et demandes urgentes.</p>
+          </div>
+          <div class="reveal" style="transition-delay: 160ms;">
+            <p class="text-xs font-bold text-gold-400 tabular-nums mb-1.5">03</p>
+            <h3 class="font-display font-semibold text-base text-white mb-1" data-i18n="feat3Title">Véhicules récents</h3>
+            <p class="text-sm text-neutral-400 leading-relaxed" data-i18n="feat3Desc">Citadines économiques, berlines premium et SUV entretenus avec soin.</p>
+          </div>
+          <div class="reveal" style="transition-delay: 240ms;">
+            <p class="text-xs font-bold text-gold-400 tabular-nums mb-1.5">04</p>
+            <h3 class="font-display font-semibold text-base text-white mb-1" data-i18n="feat4Title">Réservation WhatsApp</h3>
+            <p class="text-sm text-neutral-400 leading-relaxed" data-i18n="feat4Desc">Aucune carte bancaire requise sur le site. Confirmation directe avec l'agence.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         INTERACTIVE FLEET MARQUEE RIBBON
+         ========================================================= -->
+    <div class="marquee-wrap bg-charcoal border-b border-white/10 py-3.5 overflow-hidden select-none">
+      <div id="marquee-track" class="marquee-track items-center gap-8 text-xs sm:text-sm font-medium text-neutral-300"></div>
+    </div>
+
+    <!-- =========================================================
+         FLEET SECTION
+         ========================================================= -->
+    <section id="flotte" class="py-14 sm:py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="reveal flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
+        <div>
+          <p class="text-xs font-semibold text-gold-700 mb-2" data-i18n="fleetKicker">Flotte OMS CARS</p>
+          <h2 class="font-display font-bold text-2xl sm:text-4xl tracking-tight text-obsidian" data-i18n="fleetTitle">
+            Nos 15 véhicules disponibles à Marrakech
+          </h2>
+        </div>
+
+        <!-- Category Filter Buttons -->
+        <div class="inline-flex flex-wrap items-center gap-1 p-1 bg-neutral-200/70 rounded-xl self-start md:self-auto" role="group" aria-label="Filtrer la flotte">
+          <button type="button" data-filter="all" class="filter-btn px-3.5 py-2 rounded-lg text-xs sm:text-sm font-semibold transition-all duration-200 whitespace-nowrap" data-i18n="filterAll">Tous (15)</button>
+          <button type="button" data-filter="city" class="filter-btn px-3.5 py-2 rounded-lg text-xs sm:text-sm font-semibold transition-all duration-200 whitespace-nowrap" data-i18n="filterCity">Citadines</button>
+          <button type="button" data-filter="compact" class="filter-btn px-3.5 py-2 rounded-lg text-xs sm:text-sm font-semibold transition-all duration-200 whitespace-nowrap" data-i18n="filterCompact">Compactes</button>
+          <button type="button" data-filter="suv" class="filter-btn px-3.5 py-2 rounded-lg text-xs sm:text-sm font-semibold transition-all duration-200 whitespace-nowrap" data-i18n="filterSuv">SUV &amp; Luxe</button>
+        </div>
+      </div>
+
+      <!-- Vehicle Grid -->
+      <div id="fleet-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+
+      <!-- Instagram Showroom Strip -->
+      <div class="reveal mt-10 rounded-2xl bg-white border border-neutral-200 p-6 sm:p-8 flex flex-col lg:flex-row lg:items-center justify-between gap-6 transition-shadow hover:shadow-md">
+        <div>
+          <h3 class="font-display font-bold text-lg text-obsidian mb-1.5" data-i18n="igBannerTitle">
+            Suivez nos livraisons et nouveautés sur Instagram
+          </h3>
+          <p class="text-sm text-neutral-600 leading-relaxed" data-i18n="igBannerDesc">
+            Retrouvez nos véhicules en situation réelle à Marrakech et à l'aéroport Marrakech-Ménara sur @oms_cars.
+          </p>
+        </div>
+        <div class="flex flex-wrap items-center gap-3 shrink-0">
+          <button
+            type="button"
+            data-scroll-booking
+            class="px-4 py-2.5 rounded-lg bg-obsidian text-white text-xs sm:text-sm font-semibold hover:bg-neutral-800 active:scale-95 transition-all duration-200 whitespace-nowrap"
+            data-i18n="askAvailability"
+          >
+            Vérifier la disponibilité
+          </button>
+          <a
+            id="fleet-ig-link"
+            href="#"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="px-4 py-2.5 rounded-lg border border-neutral-300 text-obsidian text-xs sm:text-sm font-semibold hover:border-obsidian transition-colors whitespace-nowrap"
+          >
+            <span data-i18n="viewInstagram">Voir @oms_cars</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         BOOKING & CALCULATOR SECTION
+         ========================================================= -->
+    <section id="reserver" class="py-14 sm:py-20 bg-neutral-100 border-y border-neutral-200">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
+          <!-- Left Guidance Column -->
+          <div class="lg:col-span-5 reveal">
+            <p class="text-xs font-semibold text-gold-700 mb-2" data-i18n="bookKicker">Réservation rapide</p>
+            <h2 class="font-display font-bold text-2xl sm:text-4xl tracking-tight text-obsidian mb-4" data-i18n="bookTitle">
+              Calculez votre séjour et réservez sur WhatsApp
+            </h2>
+            <p class="text-sm sm:text-base text-neutral-600 leading-relaxed mb-8" data-i18n="bookIntro">
+              Sélectionnez votre véhicule, le lieu de prise en charge et vos dates. Votre message complet est préparé automatiquement pour l'équipe OMS CARS.
+            </p>
+
+            <div class="space-y-5 border-t border-neutral-200 pt-6">
+              <div class="flex items-start gap-4">
+                <span class="font-display font-bold text-sm text-gold-700 tabular-nums pt-0.5">01</span>
+                <div>
+                  <h3 class="font-semibold text-sm text-obsidian" data-i18n="step1Title">Remplissez vos informations</h3>
+                  <p class="text-sm text-neutral-600" data-i18n="step1Desc">Nom, numéro WhatsApp, lieu de départ et dates souhaitées.</p>
+                </div>
+              </div>
+              <div class="flex items-start gap-4">
+                <span class="font-display font-bold text-sm text-gold-700 tabular-nums pt-0.5">02</span>
+                <div>
+                  <h3 class="font-semibold text-sm text-obsidian" data-i18n="step2Title">Vérifiez le récapitulatif</h3>
+                  <p class="text-sm text-neutral-600" data-i18n="step2Desc">La durée en jours et le tarif estimatif s'affichent instantanément.</p>
+                </div>
+              </div>
+              <div class="flex items-start gap-4">
+                <span class="font-display font-bold text-sm text-gold-700 tabular-nums pt-0.5">03</span>
+                <div>
+                  <h3 class="font-semibold text-sm text-obsidian" data-i18n="step3Title">Confirmez sur WhatsApp</h3>
+                  <p class="text-sm text-neutral-600" data-i18n="step3Desc">Un clic ouvre WhatsApp avec le récapitulatif prêt à envoyer.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Interactive Form Card -->
+          <div class="lg:col-span-7 reveal" style="transition-delay: 100ms;">
+            <form
+              id="booking-card"
+              novalidate
+              class="bg-white border border-neutral-200 rounded-2xl p-6 sm:p-8 shadow-sm transition-all duration-300"
+            >
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                <!-- 1. Full Name -->
+                <div>
+                  <label for="f-name" class="block text-sm font-semibold text-obsidian mb-1.5">
+                    <span data-i18n="labelName">Nom complet</span> <span class="text-red-600" aria-hidden="true">*</span>
+                  </label>
+                  <input
+                    id="f-name"
+                    name="name"
+                    type="text"
+                    required
+                    autocomplete="name"
+                    class="w-full h-11 px-3.5 rounded-xl border border-neutral-300 bg-white text-sm text-obsidian placeholder:text-neutral-400 focus:border-gold-600 focus:outline-none transition-colors"
+                    placeholder="Youssef El Amrani"
+                  />
+                </div>
+
+                <!-- 2. WhatsApp / Phone -->
+                <div>
+                  <label for="f-phone" class="block text-sm font-semibold text-obsidian mb-1.5">
+                    <span data-i18n="labelPhone">WhatsApp / Téléphone</span> <span class="text-red-600" aria-hidden="true">*</span>
+                  </label>
+                  <input
+                    id="f-phone"
+                    name="phone"
+                    type="tel"
+                    required
+                    autocomplete="tel"
+                    dir="ltr"
+                    class="w-full h-11 px-3.5 rounded-xl border border-neutral-300 bg-white text-sm text-obsidian placeholder:text-neutral-400 focus:border-gold-600 focus:outline-none tabular-nums transition-colors"
+                    placeholder="+212 6 00 00 00 00"
+                  />
+                </div>
+
+                <!-- 3. Pickup Location -->
+                <div class="sm:col-span-2">
+                  <label for="f-pickup" class="block text-sm font-semibold text-obsidian mb-1.5" data-i18n="labelPickup">
+                    Lieu de prise en charge
+                  </label>
+                  <select
+                    id="f-pickup"
+                    name="pickup"
+                    class="w-full h-11 px-3.5 rounded-xl border border-neutral-300 bg-white text-sm text-obsidian focus:border-gold-600 focus:outline-none transition-colors"
+                  ></select>
+                </div>
+
+                <!-- 4. Vehicle -->
+                <div class="sm:col-span-2">
+                  <label for="f-car" class="block text-sm font-semibold text-obsidian mb-1.5" data-i18n="labelCar">
+                    Véhicule souhaité
+                  </label>
+                  <select
+                    id="f-car"
+                    name="car"
+                    class="w-full h-11 px-3.5 rounded-xl border border-neutral-300 bg-white text-sm text-obsidian focus:border-gold-600 focus:outline-none transition-colors"
+                  ></select>
+                </div>
+
+                <!-- 5. Start Date -->
+                <div>
+                  <label for="f-start" class="block text-sm font-semibold text-obsidian mb-1.5">
+                    <span data-i18n="labelStart">Date de départ</span> <span class="text-red-600" aria-hidden="true">*</span>
+                  </label>
+                  <input
+                    id="f-start"
+                    name="start"
+                    type="date"
+                    required
+                    class="w-full h-11 px-3.5 rounded-xl border border-neutral-300 bg-white text-sm text-obsidian focus:border-gold-600 focus:outline-none tabular-nums transition-colors"
+                  />
+                </div>
+
+                <!-- 6. Return Date -->
+                <div>
+                  <label for="f-end" class="block text-sm font-semibold text-obsidian mb-1.5">
+                    <span data-i18n="labelEnd">Date de retour</span> <span class="text-red-600" aria-hidden="true">*</span>
+                  </label>
+                  <input
+                    id="f-end"
+                    name="end"
+                    type="date"
+                    required
+                    class="w-full h-11 px-3.5 rounded-xl border border-neutral-300 bg-white text-sm text-obsidian focus:border-gold-600 focus:outline-none tabular-nums transition-colors"
+                  />
+                </div>
+              </div>
+
+              <!-- Live Summary Box -->
+              <div
+                id="summary-box"
+                aria-live="polite"
+                class="mt-6 rounded-xl bg-neutral-50 border border-neutral-200 p-4 sm:p-5 transition-colors"
+              >
+                <div class="flex items-center justify-between gap-4 py-1">
+                  <span class="text-sm text-neutral-600" data-i18n="summaryDurationLabel">Durée</span>
+                  <span id="sum-days" class="text-sm font-bold text-obsidian tabular-nums">—</span>
+                </div>
+                <div class="flex items-center justify-between gap-4 py-1 border-t border-neutral-200/80 mt-2 pt-2.5">
+                  <span class="text-sm text-neutral-600" data-i18n="summaryTotalLabel">Total estimé</span>
+                  <span id="sum-total" class="text-base sm:text-lg font-display font-bold text-obsidian tabular-nums">—</span>
+                </div>
+                <p id="sum-rate-note" class="hidden text-xs font-medium text-gold-700 mt-1.5 tabular-nums"></p>
+                <p class="text-xs text-neutral-500 mt-2.5 leading-relaxed" data-i18n="summaryNote">
+                  Estimation. Le tarif final et les éventuels frais de livraison sont confirmés sur WhatsApp.
+                </p>
+              </div>
+
+              <!-- Inline Validation Error -->
+              <div
+                id="f-error"
+                role="alert"
+                class="hidden mt-4 rounded-xl bg-red-50 border border-red-200 px-4 py-3 text-sm font-medium text-red-700 flex items-center gap-2.5"
+              >
+                <svg class="w-4 h-4 shrink-0 text-red-600" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+                  <path fill-rule="evenodd" d="M18 10a8 8 0 11-16 0 8 8 0 0116 0zm-7 4a1 1 0 11-2 0 1 1 0 012 0zm-1-9a1 1 0 00-1 1v4a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd"/>
+                </svg>
+                <span id="f-error-text"></span>
+              </div>
+
+              <!-- Submit Button -->
+              <button
+                type="submit"
+                class="btn-shimmer mt-6 w-full h-12 rounded-xl bg-gold-500 text-obsidian font-bold text-sm sm:text-base hover:bg-gold-400 hover:-translate-y-0.5 active:translate-y-0 transition-all duration-200 flex items-center justify-center gap-2.5 shadow-sm"
+              >
+                <svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38c1.45.79 3.08 1.21 4.79 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.8 14.02c-.24.68-1.41 1.3-1.95 1.38-.5.08-1.13.11-1.83-.11-.42-.14-.97-.32-1.66-.62-2.92-1.26-4.82-4.2-4.97-4.4-.15-.2-1.19-1.58-1.19-3.02 0-1.44.75-2.15 1.02-2.44.27-.29.59-.37.79-.37.2 0 .4 0 .57.01.18.01.43-.07.67.51.24.59.84 2.04.91 2.19.07.15.12.33.02.53-.1.2-.15.33-.29.5-.15.17-.31.38-.44.51-.15.15-.3.31-.13.61.17.3.76 1.25 1.63 2.02 1.12 1 2.07 1.31 2.37 1.46.3.15.47.12.64-.08.18-.2.75-.87.95-1.17.2-.3.4-.25.67-.15.27.1 1.73.82 2.03.97.3.15.5.22.57.35.07.13.07.75-.17 1.43z"/>
+                </svg>
+                <span data-i18n="submitBtn">Envoyer la demande sur WhatsApp</span>
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         LOCATION & CONTACT SECTION
+         ========================================================= -->
+    <section id="contact" class="py-14 sm:py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="reveal rounded-2xl bg-white border border-neutral-200 p-6 sm:p-10 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+        <div class="lg:col-span-7">
+          <p class="text-xs font-semibold text-gold-700 mb-2" data-i18n="contactKicker">Agence &amp; Retrait</p>
+          <h2 class="font-display font-bold text-2xl sm:text-3xl tracking-tight text-obsidian mb-3" data-i18n="contactTitle">
+            OMS CARS RENTAL — Aéroport Marrakech-Ménara
+          </h2>
+          <p class="text-sm sm:text-base text-neutral-600 leading-relaxed mb-6" data-i18n="contactDesc">
+            Retrouvez notre point de prise en charge près de l'aéroport international Marrakech-Ménara, ou contactez-nous directement par téléphone et Instagram.
+          </p>
+
+          <div class="flex flex-wrap items-center gap-6 text-sm text-obsidian font-medium">
+            <a id="contact-phone-link" href="#" class="hover:text-gold-700 transition-colors tabular-nums" dir="ltr"></a>
+            <span class="text-neutral-300" aria-hidden="true">·</span>
+            <a id="contact-ig-link" href="#" target="_blank" rel="noopener noreferrer" class="hover:text-gold-700 transition-colors"></a>
+          </div>
+        </div>
+
+        <div class="lg:col-span-5 flex flex-col sm:flex-row lg:flex-col gap-3 lg:items-end">
+          <a
+            id="contact-maps-btn"
+            href="#"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl bg-obsidian text-white text-sm font-semibold hover:bg-neutral-800 hover:-translate-y-0.5 transition-all duration-200 whitespace-nowrap"
+          >
+            <svg class="w-4 h-4 text-gold-400 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 21s-6-5.686-6-10a6 6 0 1112 0c0 4.314-6 10-6 10z"/>
+              <circle cx="12" cy="11" r="2.5"/>
+            </svg>
+            <span data-i18n="mapsBtn">Ouvrir sur Google Maps</span>
+          </a>
+          <button
+            type="button"
+            data-scroll-booking
+            class="inline-flex items-center justify-center px-5 py-3 rounded-xl border border-neutral-300 text-obsidian text-sm font-semibold hover:border-obsidian transition-colors whitespace-nowrap"
+            data-i18n="contactBookBtn"
+          >
+            Réserver maintenant
+          </button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       FOOTER
+       ========================================================= -->
+  <footer class="bg-obsidian text-neutral-400 border-t border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6">
+      <div class="flex items-center gap-3">
+        <img id="footer-logo" src="" alt="OMS CARS" referrerpolicy="no-referrer" class="w-8 h-8 rounded-full object-cover border border-gold-500/40 bg-black" />
+        <div>
+          <p class="font-display font-bold text-sm text-white">OMS CARS RENTAL</p>
+          <p class="text-xs text-neutral-400" data-i18n="footerCity">Marrakech · Aéroport Ménara</p>
+        </div>
+      </div>
+
+      <div class="flex flex-wrap items-center gap-5 text-xs font-medium">
+        <a href="#flotte" data-i18n="navFleet" class="hover:text-white transition-colors">Flotte</a>
+        <a href="#reserver" data-i18n="navBook" class="hover:text-white transition-colors">Réserver</a>
+        <a id="footer-ig" href="#" target="_blank" rel="noopener noreferrer" class="hover:text-white transition-colors">Instagram</a>
+        <a id="footer-maps" href="#" target="_blank" rel="noopener noreferrer" class="hover:text-white transition-colors">Google Maps</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =========================================================
+       FLOATING WHATSAPP BUTTON (Direct chat only)
+       ========================================================= -->
+  <a
+    id="floating-wa-btn"
+    href="#"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="WhatsApp OMS CARS"
+    class="wa-pulse fixed bottom-4 end-4 z-40 inline-flex items-center gap-2 h-12 px-4 rounded-full bg-[#25D366] text-obsidian font-bold text-sm shadow-lg hover:brightness-95 hover:-translate-y-0.5 transition-all duration-200 active:scale-95"
+  >
+    <svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38c1.45.79 3.08 1.21 4.79 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.8 14.02c-.24.68-1.41 1.3-1.95 1.38-.5.08-1.13.11-1.83-.11-.42-.14-.97-.32-1.66-.62-2.92-1.26-4.82-4.2-4.97-4.4-.15-.2-1.19-1.58-1.19-3.02 0-1.44.75-2.15 1.02-2.44.27-.29.59-.37.79-.37.2 0 .4 0 .57.01.18.01.43-.07.67.51.24.59.84 2.04.91 2.19.07.15.12.33.02.53-.1.2-.15.33-.29.5-.15.17-.31.38-.44.51-.15.15-.3.31-.13.61.17.3.76 1.25 1.63 2.02 1.12 1 2.07 1.31 2.37 1.46.3.15.47.12.64-.08.18-.2.75-.87.95-1.17.2-.3.4-.25.67-.15.27.1 1.73.82 2.03.97.3.15.5.22.57.35.07.13.07.75-.17 1.43z"/>
+    </svg>
+    <span class="hidden sm:inline" data-i18n="floatWa">WhatsApp</span>
+  </a>
+
+  <!-- =========================================================
+       AGENCY CONFIG (const C) & VANILLA JS LOGIC
+       ========================================================= -->
+  <script>
+    const C = {
+      agencyName: "OMS CARS",
+      agencyFullName: "OMS CARS RENTAL",
+      whatsapp: "212630875860", // international format without +
+      phoneDisplay: "+212 630-875860",
+      instagramHandle: "@oms_cars",
+      instagramUrl: "https://www.instagram.com/oms_cars/",
+      mapsUrl: "https://www.google.com/maps/place/OMS+CARS+RENTAL+-+Location+de+voiture+Marrakech+A%C3%A9roport+Menara/@31.6307438,-8.0722242,13z/data=!4m10!1m2!2m1!1slocation+voiture+marrakech!3m6!1s0xdafefa956166cf5:0xf0c99c9b15d24dd8!8m2!3d31.6019999!4d-7.9660543!15sChpsb2NhdGlvbiB2b2l0dXJlIG1hcnJha2VjaJIBEWNhcl9yZW50YWxfYWdlbmN54AEA!16s%2Fg%2F11_0bcpdqc",
+      logo: "assets/aistudio/image_5f0cb94a.png",
+      currency: "MAD",
+      longRentalDays: 10, // seuil jours pour appliquer price10
+      defaultLang: "fr",
+      pickupLocations: [
+        {
+          id: "marrakech",
+          fr: "Marrakech (Ville)",
+          en: "Marrakech (City)",
+          ar: "مراكش (المدينة)"
+        },
+        {
+          id: "airport",
+          fr: "Aéroport Marrakech-Ménara",
+          en: "Marrakech Menara Airport",
+          ar: "مطار مراكش المنارة الدولي"
+        },
+        {
+          id: "delivery",
+          fr: "Autre ville / adresse (livraison)",
+          en: "Other city / address (delivery)",
+          ar: "مدينة أو عنوان آخر (توصيل)"
+        }
+      ],
+      // confirm real prices — moyennes du marché marocain (MAD/jour) en attendant vos tarifs exacts
+      cars: [
+        {
+          id: "dacia-sandero",
+          name: "Dacia Sandero",
+          group: "city",
+          price: 250, // confirm real prices
+          price10: 220, // confirm real prices (à partir de 10 jours)
+          seats: 5,
+          gearbox: { fr: "Manuelle", en: "Manual", ar: "يدوي" },
+          fuel: { fr: "Essence / Diesel", en: "Petrol / Diesel", ar: "بنزين / ديزل" },
+          category: { fr: "Citadine", en: "City Car", ar: "سيارة اقتصادية" },
+          image: "assets/aistudio/image_f18fb75d.png"
+        },
+        {
+          id: "dacia-sandero-stepway",
+          name: "Dacia Sandero Stepway",
+          group: "city",
+          price: 300, // confirm real prices
+          price10: 270,
+          seats: 5,
+          gearbox: { fr: "Manuelle", en: "Manual", ar: "يدوي" },
+          fuel: { fr: "Diesel", en: "Diesel", ar: "ديزل" },
+          category: { fr: "Crossover", en: "Crossover", ar: "كروس أوفر" },
+          image: "assets/aistudio/image_20725e1c.png"
+        },
+        {
+          id: "citroen-c3",
+          name: "Citroën C3",
+          group: "city",
+          price: 300, // confirm real prices
+          price10: 270,
+          seats: 5,
+          gearbox: { fr: "Manuelle", en: "Manual", ar: "يدوي" },
+          fuel: { fr: "Diesel / Essence", en: "Diesel / Petrol", ar: "ديزل / بنزين" },
+          category: { fr: "Citadine", en: "City Car", ar: "سيارة اقتصادية" },
+          image: "assets/aistudio/image_7811d095.png"
+        },
+        {
+          id: "renault-clio-5",
+          name: "Renault Clio 5",
+          group: "city",
+          price: 350, // confirm real prices
+          price10: 310,
+          seats: 5,
+          gearbox: { fr: "Automatique", en: "Automatic", ar: "أوتوماتيك" },
+          fuel: { fr: "Diesel / Essence", en: "Diesel / Petrol", ar: "ديزل / بنزين" },
+          category: { fr: "Citadine", en: "Hatchback", ar: "سيارة مدمجة" },
+          image: "assets/aistudio/image_863e547d.png"
+        },
+        {
+          id: "vw-golf-8",
+          name: "Volkswagen Golf 8",
+          group: "compact",
+          price: 600, // confirm real prices
+          price10: 540,
+          seats: 5,
+          gearbox: { fr: "Automatique", en: "Automatic", ar: "أوتوماتيك" },
+          fuel: { fr: "Diesel", en: "Diesel", ar: "ديزل" },
+          category: { fr: "Compacte", en: "Compact", ar: "سيارة مدمجة" },
+          image: "assets/aistudio/image_4ce237e0.png"
+        },
+        {
+          id: "cupra-leon",
+          name: "Cupra Leon",
+          group: "compact",
+          price: 700, // confirm real prices
+          price10: 630,
+          seats: 5,
+          gearbox: { fr: "Automatique", en: "Automatic", ar: "أوتوماتيك" },
+          fuel: { fr: "Essence", en: "Petrol", ar: "بنزين" },
+          category: { fr: "Sport", en: "Sport Compact", ar: "رياضية" },
+          image: "assets/aistudio/image_62a4ed35.png"
+        },
+        {
+          id: "audi-a3-sportback",
+          name: "Audi A3 Sportback",
+          group: "compact",
+          price: 800, // confirm real prices
+          price10: 720,
+          seats: 5,
+          gearbox: { fr: "Automatique", en: "Automatic", ar: "أوتوماتيك" },
+          fuel: { fr: "Diesel", en: "Diesel", ar: "ديزل" },
+          category: { fr: "Berline Premium", en: "Premium Compact", ar: "سيدان فاخرة" },
+          image: "assets/aistudio/image_37422f21.png"
+        },
+        {
+          id: "mercedes-classe-a",
+          name: "Mercedes-Benz Classe A",
+          group: "compact",
+          price: 900, // confirm real prices
+          price10: 810,
+          seats: 5,
+          gearbox: { fr: "Automatique", en: "Automatic", ar: "أوتوماتيك" },
+          fuel: { fr: "Diesel / Essence", en: "Diesel / Petrol", ar: "ديزل / بنزين" },
+          category: { fr: "Berline AMG Line", en: "Premium Hatchback", ar: "سيدان فاخرة" },
+          image: "assets/aistudio/image_886a42cb.png"
+        },
+        {
+          id: "vw-tiguan",
+          name: "Volkswagen Tiguan",
+          group: "suv",
+          price: 850, // confirm real prices
+          price10: 760,
+          seats: 5,
+          gearbox: { fr: "Automatique", en: "Automatic", ar: "أوتوماتيك" },
+          fuel: { fr: "Diesel", en: "Diesel", ar: "ديزل" },
+          category: { fr: "SUV", en: "Midsize SUV", ar: "دفع رباعي" },
+          image: "assets/aistudio/image_c6f546ed.png"
+        },
+        {
+          id: "audi-q3-sportback",
+          name: "Audi Q3 Sportback",
+          group: "suv",
+          price: 1100, // confirm real prices
+          price10: 990,
+          seats: 5,
+          gearbox: { fr: "Automatique", en: "Automatic", ar: "أوتوماتيك" },
+          fuel: { fr: "Diesel", en: "Diesel", ar: "ديزل" },
+          category: { fr: "SUV Coupé", en: "SUV Coupe", ar: "كروس أوفر فاخر" },
+          image: "assets/aistudio/image_42bb80dc.png"
+        },
+        {
+          id: "range-rover-evoque",
+          name: "Range Rover Evoque",
+          group: "suv",
+          price: 1200, // confirm real prices
+          price10: 1080,
+          seats: 5,
+          gearbox: { fr: "Automatique", en: "Automatic", ar: "أوتوماتيك" },
+          fuel: { fr: "Diesel", en: "Diesel", ar: "ديزل" },
+          category: { fr: "SUV Premium", en: "Luxury SUV", ar: "دفع رباعي فاخر" },
+          image: "assets/aistudio/image_6ed8a920.png"
+        },
+        {
+          id: "vw-touareg",
+          name: "Volkswagen Touareg",
+          group: "suv",
+          price: 1300, // confirm real prices
+          price10: 1150,
+          seats: 5,
+          gearbox: { fr: "Automatique", en: "Automatic", ar: "أوتوماتيك" },
+          fuel: { fr: "Diesel", en: "Diesel", ar: "ديزل" },
+          category: { fr: "SUV Prestige", en: "Executive SUV", ar: "دفع رباعي فاخر" },
+          image: "assets/aistudio/image_2a844e77.png"
+        },
+        {
+          id: "range-rover-sport",
+          name: "Range Rover Sport",
+          group: "suv",
+          price: 1800, // confirm real prices
+          price10: 1600,
+          seats: 5,
+          gearbox: { fr: "Automatique", en: "Automatic", ar: "أوتوماتيك" },
+          fuel: { fr: "Diesel / Hybride", en: "Diesel / Hybrid", ar: "ديزل / هايبرد" },
+          category: { fr: "SUV Luxe", en: "Luxury SUV", ar: "دفع رباعي فاخر" },
+          image: "assets/aistudio/image_3a01d16d.png"
+        },
+        {
+          id: "audi-q8",
+          name: "Audi Q8",
+          group: "suv",
+          price: 1900, // confirm real prices
+          price10: 1700,
+          seats: 5,
+          gearbox: { fr: "Automatique", en: "Automatic", ar: "أوتوماتيك" },
+          fuel: { fr: "Diesel", en: "Diesel", ar: "ديزل" },
+          category: { fr: "SUV Luxe", en: "Luxury SUV", ar: "دفع رباعي فاخر" },
+          image: "assets/aistudio/image_046a8c72.png"
+        },
+        {
+          id: "porsche-cayenne",
+          name: "Porsche Cayenne",
+          group: "suv",
+          price: 2200, // confirm real prices
+          price10: 1950,
+          seats: 5,
+          gearbox: { fr: "Automatique", en: "Automatic", ar: "أوتوماتيك" },
+          fuel: { fr: "Essence / Hybride", en: "Petrol / Hybrid", ar: "بنزين / هايبرد" },
+          category: { fr: "SUV Prestige", en: "Performance SUV", ar: "دفع رباعي رياضي" },
+          image: "assets/aistudio/image_9df5644b.png"
+        }
+      ],
+      heroCarIds: [
+        "audi-q3-sportback",
+        "porsche-cayenne",
+        "range-rover-sport",
+        "audi-q8",
+        "mercedes-classe-a",
+        "vw-touareg"
+      ]
+    };
+
+    const DICT = {
+      fr: {
+        navFleet: "Flotte",
+        navBenefits: "Services",
+        navBook: "Réserver",
+        navContact: "Localisation",
+        headerWa: "WhatsApp",
+        navCta: "Réserver",
+        heroLocation: "Marrakech · Aéroport Marrakech-Ménara",
+        heroTitle: "Roulez avec style et confort à Marrakech.",
+        heroSubtitle: "Large choix de véhicules récents, remise rapide à l'aéroport Marrakech-Ménara ou en ville, et confirmation directe sur WhatsApp.",
+        heroCta: "Réserver un véhicule",
+        heroSecondaryCta: "Découvrir la flotte",
+        rateLabel: "Tarif journalier",
+        bookThisModel: "Réserver ce modèle",
+        feat1Title: "Aéroport Ménara & Ville",
+        feat1Desc: "Prise en charge à l'aéroport Marrakech-Ménara, en agence ou livraison à votre adresse.",
+        feat2Title: "Service 24/7",
+        feat2Desc: "Équipe disponible 7j/7 pour vos arrivées de vol et demandes urgentes.",
+        feat3Title: "Véhicules récents",
+        feat3Desc: "Citadines économiques, berlines premium et SUV entretenus avec soin.",
+        feat4Title: "Réservation WhatsApp",
+        feat4Desc: "Aucune carte bancaire requise sur le site. Confirmation directe avec l'agence.",
+        fleetKicker: "Flotte OMS CARS",
+        fleetTitle: "Nos 15 véhicules disponibles à Marrakech",
+        filterAll: "Tous (15)",
+        filterCity: "Citadines",
+        filterCompact: "Compactes",
+        filterSuv: "SUV & Luxe",
+        seatsUnit: "places",
+        perDay: "/ jour",
+        longRateTag: "10+ j :",
+        onRequest: "Sur demande",
+        bookCardBtn: "Réserver",
+        igBannerTitle: "Suivez nos livraisons et nouveautés sur Instagram",
+        igBannerDesc: "Retrouvez nos véhicules en situation réelle à Marrakech et à l'aéroport Marrakech-Ménara sur @oms_cars.",
+        askAvailability: "Vérifier la disponibilité",
+        viewInstagram: "Voir @oms_cars",
+        bookKicker: "Réservation rapide",
+        bookTitle: "Calculez votre séjour et réservez sur WhatsApp",
+        bookIntro: "Sélectionnez votre véhicule, le lieu de prise en charge et vos dates. Votre message complet est préparé automatiquement pour l'équipe OMS CARS.",
+        step1Title: "Remplissez vos informations",
+        step1Desc: "Nom, numéro WhatsApp, lieu de départ et dates souhaitées.",
+        step2Title: "Vérifiez le récapitulatif",
+        step2Desc: "La durée en jours et le tarif estimatif s'affichent instantanément.",
+        step3Title: "Confirmez sur WhatsApp",
+        step3Desc: "Un clic ouvre WhatsApp avec le récapitulatif prêt à envoyer.",
+        labelName: "Nom complet",
+        labelPhone: "WhatsApp / Téléphone",
+        labelPickup: "Lieu de prise en charge",
+        labelCar: "Véhicule souhaité",
+        labelStart: "Date de départ",
+        labelEnd: "Date de retour",
+        summaryDurationLabel: "Durée",
+        summaryTotalLabel: "Total estimé",
+        dayUnit: "jour(s)",
+        rateApplied: "Tarif appliqué :",
+        longRateApplied: "Tarif longue durée (10+ j) appliqué :",
+        summaryNote: "Estimation. Le tarif final et les éventuels frais de livraison sont confirmés sur WhatsApp.",
+        errMissingIdentity: "Veuillez entrer votre nom et votre numéro.",
+        errInvalidDates: "La date de retour doit être postérieure à la date de départ.",
+        submitBtn: "Envoyer la demande sur WhatsApp",
+        contactKicker: "Agence & Retrait",
+        contactTitle: "OMS CARS RENTAL — Aéroport Marrakech-Ménara",
+        contactDesc: "Retrouvez notre point de prise en charge près de l'aéroport international Marrakech-Ménara, ou contactez-nous directement par téléphone et Instagram.",
+        mapsBtn: "Ouvrir sur Google Maps",
+        contactBookBtn: "Réserver maintenant",
+        footerCity: "Marrakech · Aéroport Ménara",
+        floatWa: "WhatsApp",
+        waQuickGreeting: "Bonjour OMS CARS, je souhaite avoir des informations sur la location de voiture à Marrakech.",
+        waMessage: function (d) {
+          return [
+            "Bonjour " + C.agencyName + ", je souhaite réserver :",
+            "• Véhicule : " + d.carName,
+            "• Prise en charge : " + d.pickupText,
+            "• Départ : " + d.startFormatted,
+            "• Retour : " + d.endFormatted + " (" + d.days + " jour(s))",
+            "• Total estimé : " + d.totalText,
+            "Client : " + d.name,
+            "Tél : " + d.phone,
+            "Merci de confirmer la disponibilité."
+          ].join("\n");
+        }
+      },
+      en: {
+        navFleet: "Fleet",
+        navBenefits: "Services",
+        navBook: "Book",
+        navContact: "Location",
+        headerWa: "WhatsApp",
+        navCta: "Book",
+        heroLocation: "Marrakech · Marrakech Menara Airport",
+        heroTitle: "Drive with style and comfort in Marrakech.",
+        heroSubtitle: "Wide selection of recent vehicles, fast pickup at Marrakech Menara Airport or in the city, and direct confirmation on WhatsApp.",
+        heroCta: "Book a vehicle",
+        heroSecondaryCta: "Explore fleet",
+        rateLabel: "Daily rate",
+        bookThisModel: "Book this model",
+        feat1Title: "Menara Airport & City",
+        feat1Desc: "Pickup at Marrakech Menara Airport, at the agency, or delivery to your address.",
+        feat2Title: "24/7 Service",
+        feat2Desc: "Team available 7 days a week for flight arrivals and urgent requests.",
+        feat3Title: "Recent vehicles",
+        feat3Desc: "Economical city cars, premium hatchbacks, and well-maintained SUVs.",
+        feat4Title: "WhatsApp Booking",
+        feat4Desc: "No online card payment required. Direct confirmation with the agency.",
+        fleetKicker: "OMS CARS Fleet",
+        fleetTitle: "Our 15 available vehicles in Marrakech",
+        filterAll: "All (15)",
+        filterCity: "City Cars",
+        filterCompact: "Compacts",
+        filterSuv: "SUV & Luxury",
+        seatsUnit: "seats",
+        perDay: "/ day",
+        longRateTag: "10+ d:",
+        onRequest: "On request",
+        bookCardBtn: "Book",
+        igBannerTitle: "Follow our deliveries & new arrivals on Instagram",
+        igBannerDesc: "See our fleet across Marrakech and Marrakech Menara Airport on @oms_cars.",
+        askAvailability: "Check availability",
+        viewInstagram: "View @oms_cars",
+        bookKicker: "Quick booking",
+        bookTitle: "Calculate your trip and book on WhatsApp",
+        bookIntro: "Choose your vehicle, pickup location, and rental dates. Your complete booking message is prepared automatically for OMS CARS.",
+        step1Title: "Fill in your details",
+        step1Desc: "Full name, WhatsApp number, pickup location, and rental dates.",
+        step2Title: "Check the summary",
+        step2Desc: "Rental duration in days and estimated total update live.",
+        step3Title: "Confirm on WhatsApp",
+        step3Desc: "One click opens WhatsApp with your ready-to-send request.",
+        labelName: "Full name",
+        labelPhone: "WhatsApp / phone",
+        labelPickup: "Pickup location",
+        labelCar: "Vehicle",
+        labelStart: "Start date",
+        labelEnd: "Return date",
+        summaryDurationLabel: "Duration",
+        summaryTotalLabel: "Estimated total",
+        dayUnit: "day(s)",
+        rateApplied: "Applied rate:",
+        longRateApplied: "Long-rental rate (10+ d) applied:",
+        summaryNote: "Estimate. The final price and any delivery fee are confirmed on WhatsApp.",
+        errMissingIdentity: "Please enter your name and number.",
+        errInvalidDates: "Return date must be after the start date.",
+        submitBtn: "Send booking on WhatsApp",
+        contactKicker: "Agency & Pickup",
+        contactTitle: "OMS CARS RENTAL — Marrakech Menara Airport",
+        contactDesc: "Find our pickup point near Marrakech Menara International Airport, or reach us directly by phone and Instagram.",
+        mapsBtn: "Open in Google Maps",
+        contactBookBtn: "Book now",
+        footerCity: "Marrakech · Menara Airport",
+        floatWa: "WhatsApp",
+        waQuickGreeting: "Hello OMS CARS, I would like information about renting a car in Marrakech.",
+        waMessage: function (d) {
+          return [
+            "Hello " + C.agencyName + ", I would like to book:",
+            "• Vehicle: " + d.carName,
+            "• Pickup: " + d.pickupText,
+            "• Start: " + d.startFormatted,
+            "• Return: " + d.endFormatted + " (" + d.days + " day(s))",
+            "• Estimated total: " + d.totalText,
+            "Client: " + d.name,
+            "Tel: " + d.phone,
+            "Please confirm availability."
+          ].join("\n");
+        }
+      },
+      ar: {
+        navFleet: "السيارات",
+        navBenefits: "الخدمات",
+        navBook: "احجز الآن",
+        navContact: "الموقع",
+        headerWa: "واتساب",
+        navCta: "احجز",
+        heroLocation: "مراكش · مطار مراكش المنارة الدولي",
+        heroTitle: "تنقل بأناقة وراحة تامة في مراكش.",
+        heroSubtitle: "تشكيلة واسعة من السيارات الحديثة، تسليم سريع في مطار مراكش المنارة أو داخل المدينة، وتأكيد مباشر عبر واتساب.",
+        heroCta: "احجز سيارة",
+        heroSecondaryCta: "تصفح الأسطول",
+        rateLabel: "السعر اليومي",
+        bookThisModel: "احجز هذا الموديل",
+        feat1Title: "مطار المنارة والمدينة",
+        feat1Desc: "استلام السيارة في مطار مراكش المنارة، في الوكالة، أو التوصيل لعنوانك.",
+        feat2Title: "خدمة 24/7",
+        feat2Desc: "فريقنا رهن إشارتكم طوال الأسبوع لاستقبال الرحلات والطلبات.",
+        feat3Title: "سيارات حديثة",
+        feat3Desc: "سيارات اقتصادية، سيدان فاخرة، وسيارات دفع رباعي بصيانة منتظمة.",
+        feat4Title: "حجز عبر واتساب",
+        feat4Desc: "بدون دفع إلكتروني مسبق. تأكيد فوري ومباشر مع الوكالة.",
+        fleetKicker: "أسطول OMS CARS",
+        fleetTitle: "15 سيارة متوفرة للكراء في مراكش",
+        filterAll: "الكل (15)",
+        filterCity: "اقتصادية",
+        filterCompact: "سيدان ومدمجة",
+        filterSuv: "دفع رباعي وفاخرة",
+        seatsUnit: "مقاعد",
+        perDay: "/ يوم",
+        longRateTag: "10+ أيام:",
+        onRequest: "حسب الطلب",
+        bookCardBtn: "احجز",
+        igBannerTitle: "تابعوا جديد أسطولنا والتسليمات على إنستغرام",
+        igBannerDesc: "اكتشفوا سياراتنا في مراكش ومطار مراكش المنارة عبر حساب @oms_cars.",
+        askAvailability: "استفسر عن التوفر",
+        viewInstagram: "حساب @oms_cars",
+        bookKicker: "حجز سريع",
+        bookTitle: "احسب مدة الكراء واحجز عبر واتساب",
+        bookIntro: "اختر السيارة ومكان الاستلام وتواريخ الرحلة. يتم تجهيز رسالة الحجز كاملة لإرسالها مباشرة إلى فريق OMS CARS.",
+        step1Title: "أدخل معلوماتك",
+        step1Desc: "الاسم الكامل، رقم الواتساب، مكان الاستلام وتواريخ الكراء.",
+        step2Title: "راجع الملخص",
+        step2Desc: "يتم حساب عدد الأيام والمبلغ التقديري بشكل فوري.",
+        step3Title: "أكّد عبر واتساب",
+        step3Desc: "بضغطة واحدة يفتح واتساب برسالة الحجز جاهزة للإرسال.",
+        labelName: "الاسم الكامل",
+        labelPhone: "رقم الواتساب / الهاتف",
+        labelPickup: "مكان الاستلام",
+        labelCar: "السيارة المختارة",
+        labelStart: "تاريخ الاستلام",
+        labelEnd: "تاريخ الإرجاع",
+        summaryDurationLabel: "المدة",
+        summaryTotalLabel: "المجموع التقديري",
+        dayUnit: "يوم / أيام",
+        rateApplied: "السعر المطبق:",
+        longRateApplied: "تم تطبيق سعر المدة الطويلة (+10 أيام):",
+        summaryNote: "تقدير أولي. يتم تأكيد السعر النهائي ومصاريف التوصيل عبر واتساب.",
+        errMissingIdentity: "يرجى إدخال الاسم ورقم الهاتف.",
+        errInvalidDates: "يجب أن يكون تاريخ الإرجاع بعد تاريخ الاستلام.",
+        submitBtn: "إرسال الطلب عبر واتساب",
+        contactKicker: "الوكالة والاستلام",
+        contactTitle: "OMS CARS RENTAL — مطار مراكش المنارة",
+        contactDesc: "تفضل بزيارة نقطة الاستلام قرب مطار مراكش المنارة الدولي، أو تواصل معنا مباشرة عبر الهاتف وإنستغرام.",
+        mapsBtn: "فتح في خرائط جوجل",
+        contactBookBtn: "احجز الآن",
+        footerCity: "مراكش · مطار المنارة",
+        floatWa: "واتساب",
+        waQuickGreeting: "السلام عليكم OMS CARS، أود الاستفسار عن كراء سيارة في مراكش.",
+        waMessage: function (d) {
+          return [
+            "مرحباً " + C.agencyName + "، أود حجز:",
+            "• السيارة: " + d.carName,
+            "• مكان الاستلام: " + d.pickupText,
+            "• الاستلام: " + d.startFormatted,
+            "• الإرجاع: " + d.endFormatted + " (" + d.days + " أيام)",
+            "• المجموع التقديري: " + d.totalText,
+            "العميل: " + d.name,
+            "الهاتف: " + d.phone,
+            "يرجى تأكيد التوفر."
+          ].join("\n");
+        }
+      }
+    };
+
+    // =========================================================
+    // STATE & HELPERS
+    // =========================================================
+    let currentLang = C.defaultLang;
+    let currentFilter = "all";
+    let heroIndex = 0;
+    let heroTimer = null;
+
+    const $ = (id) => document.getElementById(id);
+
+    function getTodayISO() {
+      const now = new Date();
+      const y = now.getFullYear();
+      const m = String(now.getMonth() + 1).padStart(2, "0");
+      const d = String(now.getDate()).padStart(2, "0");
+      return y + "-" + m + "-" + d;
+    }
+
+    function formatNumber(n) {
+      return new Intl.NumberFormat(currentLang === "ar" ? "fr-MA" : currentLang === "en" ? "en-US" : "fr-FR").format(n);
+    }
+
+    function formatDateDMY(iso) {
+      if (!iso) return "";
+      const parts = iso.split("-");
+      if (parts.length !== 3) return iso;
+      return parts[2] + "/" + parts[1] + "/" + parts[0];
+    }
+
+    function calcDays(startISO, endISO) {
+      if (!startISO || !endISO) return 0;
+      const s = new Date(startISO + "T00:00:00");
+      const e = new Date(endISO + "T00:00:00");
+      const diff = Math.round((e.getTime() - s.getTime()) / 86400000);
+      return diff > 0 ? diff : 0;
+    }
+
+    function getCarById(id) {
+      return C.cars.find((c) => c.id === id) || C.cars[0];
+    }
+
+    function getDailyRate(car, days) {
+      if (car.price == null) return null;
+      if (car.price10 != null && days >= C.longRentalDays) {
+        return car.price10;
+      }
+      return car.price;
+    }
+
+    function scrollToBooking(carId) {
+      const card = $("booking-card");
+      const carSelect = $("f-car");
+      if (carId && carSelect) {
+        carSelect.value = carId;
+        updateSummary();
+      }
+      if (!card) return;
+      const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      card.scrollIntoView({ behavior: reduced ? "auto" : "smooth", block: "center" });
+      card.classList.remove("booking-highlight");
+      void card.offsetWidth;
+      card.classList.add("booking-highlight");
+      setTimeout(() => card.classList.remove("booking-highlight"), 1400);
+    }
+
+    // =========================================================
+    // SCROLL PROGRESS, HEADER SHADOW & REVEAL OBSERVER
+    // =========================================================
+    function initScrollMotion() {
+      const progressBar = $("scroll-progress");
+      const header = $("site-header");
+      let ticking = false;
+
+      window.addEventListener(
+        "scroll",
+        () => {
+          if (ticking) return;
+          ticking = true;
+          requestAnimationFrame(() => {
+            const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+            const ratio = docHeight > 0 ? Math.min(1, Math.max(0, window.scrollY / docHeight)) : 0;
+            if (progressBar) {
+              progressBar.style.transform = "scaleX(" + ratio + ")";
+            }
+            if (header) {
+              header.classList.toggle("shadow-xl", window.scrollY > 24);
+            }
+            ticking = false;
+          });
+        },
+        { passive: true }
+      );
+
+      const reveals = document.querySelectorAll(".reveal");
+      if ("IntersectionObserver" in window && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+        const io = new IntersectionObserver(
+          (entries) => {
+            entries.forEach((entry) => {
+              if (entry.isIntersecting) {
+                entry.target.classList.add("is-visible");
+                io.unobserve(entry.target);
+              }
+            });
+          },
+          { threshold: 0.1 }
+        );
+        reveals.forEach((el) => io.observe(el));
+      } else {
+        reveals.forEach((el) => el.classList.add("is-visible"));
+      }
+    }
+
+    // =========================================================
+    // RENDERERS
+    // =========================================================
+    function initStaticLinks() {
+      $("brand-logo").src = C.logo;
+      $("footer-logo").src = C.logo;
+      $("fleet-ig-link").href = C.instagramUrl;
+      $("contact-ig-link").href = C.instagramUrl;
+      $("contact-ig-link").textContent = "Instagram " + C.instagramHandle;
+      $("contact-phone-link").href = "tel:+" + C.whatsapp;
+      $("contact-phone-link").textContent = C.phoneDisplay;
+      $("contact-maps-btn").href = C.mapsUrl;
+      $("footer-ig").href = C.instagramUrl;
+      $("footer-maps").href = C.mapsUrl;
+      renderMarquee();
+      updateDirectWhatsAppLinks();
+    }
+
+    function renderMarquee() {
+      const track = $("marquee-track");
+      const items = C.cars.concat(C.cars);
+      track.innerHTML = "";
+      items.forEach((car) => {
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "inline-flex items-center gap-3 hover:text-gold-400 transition-colors whitespace-nowrap";
+        btn.innerHTML = `<span>${car.name}</span><span class="text-gold-500/60" aria-hidden="true">·</span>`;
+        btn.addEventListener("click", () => scrollToBooking(car.id));
+        track.appendChild(btn);
+      });
+    }
+
+    function updateDirectWhatsAppLinks() {
+      const t = DICT[currentLang];
+      const directHref = "https://wa.me/" + C.whatsapp + "?text=" + encodeURIComponent(t.waQuickGreeting);
+      $("header-wa-btn").href = directHref;
+      $("floating-wa-btn").href = directHref;
+    }
+
+    function renderHeroDots() {
+      const wrap = $("hero-dots");
+      wrap.innerHTML = "";
+      C.heroCarIds.forEach((id, idx) => {
+        const dot = document.createElement("button");
+        dot.type = "button";
+        const car = getCarById(id);
+        dot.setAttribute("aria-label", car.name);
+        dot.className =
+          idx === heroIndex
+            ? "h-1.5 w-6 rounded-full bg-gold-500 transition-all duration-300"
+            : "h-1.5 w-1.5 rounded-full bg-neutral-300 hover:bg-neutral-400 transition-all duration-300";
+        dot.addEventListener("click", () => {
+          heroIndex = idx;
+          renderHeroCar(true);
+          restartHeroAutoplay();
+        });
+        wrap.appendChild(dot);
+      });
+    }
+
+    function renderHeroCar(animateSwap) {
+      const t = DICT[currentLang];
+      const car = getCarById(C.heroCarIds[heroIndex]);
+      $("hero-car-cat").textContent = car.category[currentLang];
+      $("hero-car-name").textContent = car.name;
+      $("hero-car-meta").textContent = car.seats + " " + t.seatsUnit + " · " + car.gearbox[currentLang];
+      const img = $("hero-car-img");
+      img.src = car.image;
+      img.alt = car.name + " — " + C.agencyName;
+      if (animateSwap) {
+        img.classList.remove("car-swap-anim");
+        void img.offsetWidth;
+        img.classList.add("car-swap-anim");
+      }
+      $("hero-car-price").textContent =
+        car.price != null ? formatNumber(car.price) + " " + C.currency + " " + t.perDay : t.onRequest;
+      $("hero-car-book").onclick = () => scrollToBooking(car.id);
+      renderHeroDots();
+    }
+
+    function startHeroAutoplay() {
+      if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+      clearInterval(heroTimer);
+      heroTimer = setInterval(() => {
+        heroIndex = (heroIndex + 1) % C.heroCarIds.length;
+        renderHeroCar(true);
+      }, 4500);
+    }
+
+    function restartHeroAutoplay() {
+      clearInterval(heroTimer);
+      startHeroAutoplay();
+    }
+
+    function attachCardTilt(card) {
+      if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+      if (!window.matchMedia("(hover: hover)").matches) return;
+
+      card.addEventListener("mousemove", (e) => {
+        const rect = card.getBoundingClientRect();
+        const x = (e.clientX - rect.left) / rect.width - 0.5;
+        const y = (e.clientY - rect.top) / rect.height - 0.5;
+        card.style.transform =
+          "perspective(950px) rotateX(" + (-y * 4.5).toFixed(2) + "deg) rotateY(" + (x * 4.5).toFixed(2) + "deg) translateY(-6px)";
+      });
+
+      card.addEventListener("mouseleave", () => {
+        card.style.transform = "";
+      });
+    }
+
+    function renderFleet() {
+      const t = DICT[currentLang];
+      const grid = $("fleet-grid");
+      grid.innerHTML = "";
+
+      const list = C.cars.filter((c) => currentFilter === "all" || c.group === currentFilter);
+
+      list.forEach((car, idx) => {
+        const article = document.createElement("article");
+        article.className =
+          "group tilt-card card-enter bg-white border border-neutral-200 rounded-2xl p-5 flex flex-col justify-between hover:shadow-xl hover:border-gold-500/40";
+        article.style.animationDelay = Math.min(idx * 55, 500) + "ms";
+
+        const priceText =
+          car.price != null
+            ? formatNumber(car.price) + " " + C.currency + " " + t.perDay
+            : t.onRequest;
+
+        const longRateHtml =
+          car.price != null && car.price10 != null
+            ? `<span class="block text-[11px] text-gold-700 font-medium tabular-nums">${t.longRateTag} ${formatNumber(car.price10)} ${C.currency} ${t.perDay}</span>`
+            : "";
+
+        article.innerHTML = `
+          <div>
+            <div class="aspect-[16/10] w-full rounded-xl bg-white flex items-center justify-center p-2 mb-4 overflow-hidden relative">
+              <img
+                src="${car.image}"
+                alt="${car.name}"
+                loading="lazy"
+                referrerpolicy="no-referrer"
+                class="w-full h-full object-contain transition-transform duration-500 ease-out group-hover:scale-[1.08] group-hover:-translate-y-1.5"
+                onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');"
+              />
+              <div class="hidden flex-col items-center justify-center text-center text-neutral-400 p-4">
+                <svg class="w-10 h-10 mb-2" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M3 13l2-5a2 2 0 011.87-1.3h10.26A2 2 0 0119 8l2 5m-18 0v4a1 1 0 001 1h1a1 1 0 001-1v-1h12v1a1 1 0 001 1h1a1 1 0 001-1v-4m-18 0h18"/>
+                </svg>
+                <span class="text-xs font-medium">${car.name}</span>
+              </div>
+            </div>
+
+            <p class="text-xs font-semibold text-gold-700 mb-1">${car.category[currentLang]}</p>
+            <h3 class="font-display font-bold text-lg text-obsidian mb-1.5 group-hover:text-gold-700 transition-colors">${car.name}</h3>
+            <p class="text-xs sm:text-sm text-neutral-600 mb-4 tabular-nums">
+              ${car.seats} ${t.seatsUnit} · ${car.gearbox[currentLang]} · ${car.fuel[currentLang]}
+            </p>
+          </div>
+
+          <div class="pt-4 border-t border-neutral-100 flex items-center justify-between gap-3">
+            <div>
+              <span class="block text-[11px] text-neutral-500">${t.rateLabel}</span>
+              <span class="font-display font-bold text-base text-obsidian tabular-nums">${priceText}</span>
+              ${longRateHtml}
+            </div>
+            <button
+              type="button"
+              data-book-car="${car.id}"
+              class="px-4 py-2.5 rounded-xl bg-obsidian text-white text-xs sm:text-sm font-semibold hover:bg-gold-500 hover:text-obsidian active:scale-95 transition-all duration-200 whitespace-nowrap shrink-0"
+            >
+              ${t.bookCardBtn}
+            </button>
+          </div>
+        `;
+
+        attachCardTilt(article);
+        grid.appendChild(article);
+      });
+
+      grid.querySelectorAll("[data-book-car]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          scrollToBooking(btn.getAttribute("data-book-car"));
+        });
+      });
+
+      document.querySelectorAll(".filter-btn").forEach((btn) => {
+        const active = btn.getAttribute("data-filter") === currentFilter;
+        btn.className = active
+          ? "filter-btn px-3.5 py-2 rounded-lg text-xs sm:text-sm font-semibold bg-white text-obsidian shadow-sm transition-all duration-200 whitespace-nowrap"
+          : "filter-btn px-3.5 py-2 rounded-lg text-xs sm:text-sm font-semibold text-neutral-600 hover:text-obsidian transition-all duration-200 whitespace-nowrap";
+      });
+    }
+
+    function renderSelectOptions() {
+      const pickupEl = $("f-pickup");
+      const prevPickup = pickupEl.value;
+      pickupEl.innerHTML = "";
+      C.pickupLocations.forEach((loc) => {
+        const opt = document.createElement("option");
+        opt.value = loc.id;
+        opt.textContent = loc[currentLang];
+        pickupEl.appendChild(opt);
+      });
+      if (prevPickup && C.pickupLocations.some((l) => l.id === prevPickup)) {
+        pickupEl.value = prevPickup;
+      }
+
+      const carEl = $("f-car");
+      const prevCar = carEl.value;
+      carEl.innerHTML = "";
+      C.cars.forEach((car) => {
+        const opt = document.createElement("option");
+        opt.value = car.id;
+        opt.textContent = car.name;
+        carEl.appendChild(opt);
+      });
+      if (prevCar && C.cars.some((c) => c.id === prevCar)) {
+        carEl.value = prevCar;
+      }
+    }
+
+    function updateSummary() {
+      const t = DICT[currentLang];
+      const startISO = $("f-start").value;
+      const endISO = $("f-end").value;
+      const car = getCarById($("f-car").value);
+      const days = calcDays(startISO, endISO);
+
+      const daysEl = $("sum-days");
+      const totalEl = $("sum-total");
+      daysEl.textContent = days > 0 ? days + " " + t.dayUnit : "—";
+
+      const rateNoteEl = $("sum-rate-note");
+      if (car.price == null) {
+        totalEl.textContent = t.onRequest;
+        rateNoteEl.classList.add("hidden");
+      } else if (days > 0) {
+        const rate = getDailyRate(car, days);
+        const total = rate * days;
+        const isLong = car.price10 != null && days >= C.longRentalDays;
+        totalEl.textContent = formatNumber(total) + " " + C.currency;
+        rateNoteEl.textContent =
+          (isLong ? t.longRateApplied : t.rateApplied) + " " + formatNumber(rate) + " " + C.currency + " " + t.perDay;
+        rateNoteEl.classList.remove("hidden");
+
+        totalEl.classList.remove("summary-pop");
+        void totalEl.offsetWidth;
+        totalEl.classList.add("summary-pop");
+      } else {
+        totalEl.textContent = formatNumber(car.price) + " " + C.currency + " " + t.perDay;
+        rateNoteEl.classList.add("hidden");
+      }
+    }
+
+    function showError(msg) {
+      const box = $("f-error");
+      const txt = $("f-error-text");
+      if (!msg) {
+        box.classList.add("hidden");
+        txt.textContent = "";
+        return;
+      }
+      txt.textContent = msg;
+      box.classList.remove("hidden");
+    }
+
+    function applyLanguage(lang) {
+      currentLang = DICT[lang] ? lang : "fr";
+      const t = DICT[currentLang];
+
+      document.documentElement.lang = currentLang;
+      document.documentElement.dir = currentLang === "ar" ? "rtl" : "ltr";
+
+      document.querySelectorAll("[data-i18n]").forEach((el) => {
+        const key = el.getAttribute("data-i18n");
+        if (typeof t[key] === "string") {
+          el.textContent = t[key];
+        }
+      });
+
+      document.querySelectorAll(".lang-btn").forEach((btn) => {
+        const active = btn.getAttribute("data-lang") === currentLang;
+        btn.className = active
+          ? "lang-btn px-2 py-1 rounded-md bg-gold-500 text-obsidian transition-colors whitespace-nowrap"
+          : "lang-btn px-2 py-1 rounded-md text-neutral-300 hover:text-white transition-colors whitespace-nowrap";
+      });
+
+      updateDirectWhatsAppLinks();
+      renderHeroCar(false);
+      renderFleet();
+      renderSelectOptions();
+      updateSummary();
+      showError("");
+    }
+
+    // =========================================================
+    // EVENTS & INITIALIZATION
+    // =========================================================
+    document.addEventListener("DOMContentLoaded", () => {
+      initStaticLinks();
+      initScrollMotion();
+
+      const today = getTodayISO();
+      const startInput = $("f-start");
+      const endInput = $("f-end");
+      startInput.min = today;
+      endInput.min = today;
+
+      $("hero-prev").addEventListener("click", () => {
+        heroIndex = (heroIndex - 1 + C.heroCarIds.length) % C.heroCarIds.length;
+        renderHeroCar(true);
+        restartHeroAutoplay();
+      });
+
+      $("hero-next").addEventListener("click", () => {
+        heroIndex = (heroIndex + 1) % C.heroCarIds.length;
+        renderHeroCar(true);
+        restartHeroAutoplay();
+      });
+
+      const heroShowcase = $("hero-showcase");
+      heroShowcase.addEventListener("mouseenter", () => clearInterval(heroTimer));
+      heroShowcase.addEventListener("mouseleave", () => startHeroAutoplay());
+
+      startInput.addEventListener("change", () => {
+        const s = startInput.value;
+        endInput.min = s || today;
+        if (endInput.value && s && endInput.value < s) {
+          endInput.value = "";
+        }
+        showError("");
+        updateSummary();
+      });
+
+      endInput.addEventListener("change", () => {
+        showError("");
+        updateSummary();
+      });
+
+      $("f-car").addEventListener("change", () => {
+        showError("");
+        updateSummary();
+      });
+
+      $("f-name").addEventListener("input", () => showError(""));
+      $("f-phone").addEventListener("input", () => showError(""));
+
+      document.querySelectorAll("[data-scroll-booking]").forEach((btn) => {
+        btn.addEventListener("click", () => scrollToBooking());
+      });
+
+      document.querySelectorAll(".lang-btn").forEach((btn) => {
+        btn.addEventListener("click", () => applyLanguage(btn.getAttribute("data-lang")));
+      });
+
+      document.querySelectorAll(".filter-btn").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          currentFilter = btn.getAttribute("data-filter");
+          renderFleet();
+        });
+      });
+
+      $("booking-card").addEventListener("submit", (e) => {
+        e.preventDefault();
+        const t = DICT[currentLang];
+        const name = $("f-name").value.trim();
+        const phone = $("f-phone").value.trim();
+        const pickupSelect = $("f-pickup");
+        const pickupText = pickupSelect.options[pickupSelect.selectedIndex]?.textContent || "";
+        const car = getCarById($("f-car").value);
+        const startISO = startInput.value;
+        const endISO = endInput.value;
+        const days = calcDays(startISO, endISO);
+
+        if (!name || !phone) {
+          showError(t.errMissingIdentity);
+          if (!name) $("f-name").focus();
+          else $("f-phone").focus();
+          return;
+        }
+
+        if (!startISO || !endISO || days <= 0) {
+          showError(t.errInvalidDates);
+          if (!startISO) startInput.focus();
+          else endInput.focus();
+          return;
+        }
+
+        showError("");
+
+        const rate = getDailyRate(car, days);
+        const totalText = rate != null ? formatNumber(rate * days) + " " + C.currency : t.onRequest;
+
+        const msg = t.waMessage({
+          carName: car.name,
+          pickupText: pickupText,
+          startFormatted: formatDateDMY(startISO),
+          endFormatted: formatDateDMY(endISO),
+          days: days,
+          totalText: totalText,
+          name: name,
+          phone: phone
+        });
+
+        const waUrl = "https://wa.me/" + C.whatsapp + "?text=" + encodeURIComponent(msg);
+        window.open(waUrl, "_blank", "noopener");
+      });
+
+      applyLanguage(C.defaultLang);
+      startHeroAutoplay();
+    });
+  </script>
+</body>
+</html>
